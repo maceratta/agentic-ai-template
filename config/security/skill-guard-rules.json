@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "scanRoots": [
+    "skills"
+  ],
+  "excludeDirs": [
+    ".git",
+    "node_modules",
+    ".venv",
+    "venv",
+    "dist",
+    "build",
+    "__pycache__"
+  ],
+  "excludeExtensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".gif",
+    ".webp",
+    ".pdf",
+    ".zip",
+    ".skill",
+    ".woff",
+    ".woff2",
+    ".ttf",
+    ".otf"
+  ],
+  "highRiskPatterns": [
+    "\\bcurl\\b",
+    "\\bwget\\b",
+    "\\bnc\\b",
+    "\\bncat\\b",
+    "\\btelnet\\b",
+    "\\bssh\\b",
+    "\\bscp\\b",
+    "\\brsync\\b",
+    "\\bosascript\\b",
+    "\\beval\\s*\\(",
+    "\\bnew\\s+Function\\s*\\(",
+    "child_process",
+    "\\bexec\\s*\\(",
+    "\\bexecSync\\s*\\(",
+    "\\bspawn\\s*\\(",
+    "\\bspawnSync\\s*\\(",
+    "process\\.env",
+    "API_KEY",
+    "SECRET",
+    "TOKEN",
+    "Authorization:",
+    "rm\\s+-rf",
+    "chmod\\s+777",
+    "\\bsudo\\b",
+    "launchctl",
+    "crontab"
+  ],
+  "mediumRiskPatterns": [
+    "https?://",
+    "fetch\\s*\\(",
+    "axios",
+    "requests\\.",
+    "subprocess",
+    "pty",
+    "open\\s*\\(",
+    "socket"
+  ],
+  "severityThreshold": "high"
+}

@@ -1,0 +1,45 @@
+# Personal memory and daily logs
+memory/
+memory/*.md
+
+# Platform-specific hidden directories
+.clawhub/
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+config.json
+
+# Learnings (choose: track in repo for team use, or ignore for personal use)
+# To track team learnings, comment out the next two lines:
+.learnings/
+!.learnings/.gitkeep
+
+# Runtime output
+framework/full-mode/runtime/runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

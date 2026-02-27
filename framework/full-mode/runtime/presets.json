@@ -1,0 +1,270 @@
+{
+  "presets": {
+    "software-low": {
+      "description": "Software feature, low/medium risk",
+      "roles": [
+        "Product/Problem Owner",
+        "Principal Architect",
+        "Software Engineer (Executor)",
+        "QA/Test Engineer",
+        "Performance Engineer",
+        "Security Reviewer",
+        "Release Judge"
+      ],
+      "gates": [
+        {
+          "name": "intake",
+          "required_roles": [
+            "Product/Problem Owner"
+          ]
+        },
+        {
+          "name": "architecture",
+          "required_roles": [
+            "Principal Architect"
+          ]
+        },
+        {
+          "name": "implementation",
+          "required_roles": [
+            "Software Engineer (Executor)"
+          ]
+        },
+        {
+          "name": "verification",
+          "required_roles": [
+            "QA/Test Engineer",
+            "Performance Engineer",
+            "Security Reviewer"
+          ]
+        },
+        {
+          "name": "release",
+          "required_roles": [
+            "Release Judge"
+          ]
+        }
+      ]
+    },
+    "ml-prod": {
+      "description": "Production ML/AI implementation, high rigor",
+      "roles": [
+        "Product/Problem Owner",
+        "Principal Architect",
+        "Data Steward",
+        "Data Engineer",
+        "Analytics Engineer",
+        "Feature/Model Scientist",
+        "Experimentation & Causal Inference Scientist",
+        "ML Engineer",
+        "MLOps/LLMOps Engineer",
+        "Software Engineer (Executor)",
+        "QA/Test Engineer",
+        "Eval Engineer",
+        "Performance Engineer",
+        "Security Reviewer",
+        "Reliability/SRE",
+        "Red-Team Critic",
+        "Release Judge"
+      ],
+      "gates": [
+        {
+          "name": "intake",
+          "required_roles": [
+            "Product/Problem Owner"
+          ]
+        },
+        {
+          "name": "architecture",
+          "required_roles": [
+            "Principal Architect",
+            "Red-Team Critic"
+          ]
+        },
+        {
+          "name": "data-ml-readiness",
+          "required_roles": [
+            "Data Steward",
+            "Data Engineer",
+            "Analytics Engineer",
+            "Feature/Model Scientist",
+            "Experimentation & Causal Inference Scientist"
+          ]
+        },
+        {
+          "name": "implementation",
+          "required_roles": [
+            "ML Engineer",
+            "MLOps/LLMOps Engineer",
+            "Software Engineer (Executor)"
+          ]
+        },
+        {
+          "name": "verification",
+          "required_roles": [
+            "QA/Test Engineer",
+            "Eval Engineer",
+            "Performance Engineer",
+            "Security Reviewer",
+            "Reliability/SRE"
+          ]
+        },
+        {
+          "name": "release",
+          "required_roles": [
+            "Release Judge"
+          ]
+        }
+      ]
+    },
+    "research-deep": {
+      "description": "Deep research and synthesis workflow",
+      "roles": [
+        "Product/Problem Owner",
+        "Requirements Analyst",
+        "Deep Research Agent",
+        "Technical Writer",
+        "Business Panel Experts",
+        "Socratic Mentor",
+        "Release Judge"
+      ],
+      "gates": [
+        {
+          "name": "intake",
+          "required_roles": [
+            "Product/Problem Owner",
+            "Requirements Analyst"
+          ]
+        },
+        {
+          "name": "research",
+          "required_roles": [
+            "Deep Research Agent"
+          ]
+        },
+        {
+          "name": "challenge",
+          "required_roles": [
+            "Business Panel Experts",
+            "Socratic Mentor"
+          ]
+        },
+        {
+          "name": "synthesis",
+          "required_roles": [
+            "Technical Writer",
+            "Release Judge"
+          ]
+        },
+        {
+          "name": "release",
+          "required_roles": [
+            "Release Judge"
+          ]
+        }
+      ]
+    },
+    "debug-root-cause": {
+      "description": "Production debugging and stabilization",
+      "roles": [
+        "Product/Problem Owner",
+        "Principal Architect",
+        "Red-Team Critic",
+        "Software Engineer (Executor)",
+        "Refactoring Expert",
+        "QA/Test Engineer",
+        "Performance Engineer",
+        "Security Reviewer",
+        "Reliability/SRE",
+        "Release Judge"
+      ],
+      "gates": [
+        {
+          "name": "intake",
+          "required_roles": [
+            "Product/Problem Owner"
+          ]
+        },
+        {
+          "name": "diagnosis",
+          "required_roles": [
+            "Red-Team Critic",
+            "Principal Architect"
+          ]
+        },
+        {
+          "name": "patch",
+          "required_roles": [
+            "Software Engineer (Executor)",
+            "Refactoring Expert"
+          ]
+        },
+        {
+          "name": "verification",
+          "required_roles": [
+            "QA/Test Engineer",
+            "Performance Engineer",
+            "Security Reviewer",
+            "Reliability/SRE"
+          ]
+        },
+        {
+          "name": "release",
+          "required_roles": [
+            "Release Judge"
+          ]
+        }
+      ]
+    },
+    "architecture-split": {
+      "description": "Complex frontend/backend architecture track",
+      "roles": [
+        "Product/Problem Owner",
+        "Requirements Analyst",
+        "Principal Architect",
+        "Backend Architect",
+        "Frontend Architect",
+        "Security Reviewer",
+        "Performance Engineer",
+        "Technical Writer",
+        "Release Judge"
+      ],
+      "gates": [
+        {
+          "name": "intake",
+          "required_roles": [
+            "Product/Problem Owner",
+            "Requirements Analyst"
+          ]
+        },
+        {
+          "name": "architecture",
+          "required_roles": [
+            "Principal Architect",
+            "Backend Architect",
+            "Frontend Architect"
+          ]
+        },
+        {
+          "name": "verification",
+          "required_roles": [
+            "Security Reviewer",
+            "Performance Engineer"
+          ]
+        },
+        {
+          "name": "documentation",
+          "required_roles": [
+            "Technical Writer"
+          ]
+        },
+        {
+          "name": "release",
+          "required_roles": [
+            "Release Judge"
+          ]
+        }
+      ]
+    }
+  }
+}

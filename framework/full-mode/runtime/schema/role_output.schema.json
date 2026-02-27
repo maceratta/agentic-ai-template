@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RoleOutput",
+  "type": "object",
+  "required": ["role", "status", "summary"],
+  "properties": {
+    "role": {"type": "string"},
+    "status": {"type": "string", "enum": ["PASS", "FAIL", "BLOCKED", "PENDING"]},
+    "summary": {"type": "array", "items": {"type": "string"}},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "blockers": {"type": "array", "items": {"type": "string"}},
+    "next_actions": {"type": "array", "items": {"type": "string"}}
+  }
+}

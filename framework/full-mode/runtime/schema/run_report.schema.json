@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunReport",
+  "type": "object",
+  "required": ["run_id", "preset", "task", "gate_results", "final_status"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "preset": {"type": "string"},
+    "task": {"type": "object"},
+    "gate_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["gate", "status"],
+        "properties": {
+          "gate": {"type": "string"},
+          "status": {"type": "string", "enum": ["PASS", "FAIL", "BLOCKED"]},
+          "details": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "final_status": {"type": "string", "enum": ["PASS", "FAIL", "BLOCKED"]},
+    "next_actions": {"type": "array", "items": {"type": "string"}}
+  }
+}
